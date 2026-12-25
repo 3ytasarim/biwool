@@ -1,0 +1,23 @@
+/node_modules
+/.next*/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# gerçek bağlantı bilgileri asla commit edilmez
+.env
+.env.*
+!.env.example
+
+# panelden yüklenen dosyalar (sunucuda kalıcı disk)
+/storage/
+
+# eski sitenin arşivi (yalnızca yerel kaynak)
+/kaynak-site/
+
+# yerel yedekler
+/yedek/
+
+.DS_Store
+*.pem
+npm-debug.log*

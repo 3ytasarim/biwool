@@ -1,0 +1,116 @@
+:where(.p-hakkimizda) *{box-sizing:border-box}
+:where(.p-hakkimizda) a,:where(.p-hakkimizda) button{cursor:pointer;text-decoration:none;color:inherit}
+:where(.p-hakkimizda) button,:where(.p-hakkimizda) input,:where(.p-hakkimizda) textarea,:where(.p-hakkimizda) select{font:inherit}
+:where(.p-hakkimizda) button{border:none;background:none;padding:0}
+:where(.p-hakkimizda) button:hover,:where(.p-hakkimizda) a:hover,:where(.p-hakkimizda) summary:hover{color:var(--b)}
+:where(.p-hakkimizda) .wrap{width:90%;max-width:1280px;margin:auto}
+:where(.p-hakkimizda) .row,:where(.p-hakkimizda) nav,:where(.p-hakkimizda) .buttons{display:flex;align-items:center;justify-content:space-between;gap:20px}
+:where(.p-hakkimizda) nav{gap:clamp(16px,2vw,38px)}
+:where(.p-hakkimizda) .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 24px;border-radius:36px;font-weight:bold;background:linear-gradient(110deg,#754b28,#996936);color:white;font-size:16px;white-space:nowrap;gap:14px}
+:where(.p-hakkimizda) .btn:after{content:'→';font-size:1.2em;line-height:1}
+:where(.p-hakkimizda) .btn:hover{background:#58371d;color:white}
+:where(.p-hakkimizda) .outline{background:transparent;color:inherit;border:1px solid}
+:where(.p-hakkimizda) .outline:after{display:none}
+:where(.p-hakkimizda) .buttons{justify-content:flex-start;gap:14px;flex-wrap:wrap}
+:where(.p-hakkimizda) h1,:where(.p-hakkimizda) h2,:where(.p-hakkimizda) h3,:where(.p-hakkimizda) p{margin:0}
+:where(.p-hakkimizda) h1,:where(.p-hakkimizda) h2,:where(.p-hakkimizda) h3{line-height:1.09;letter-spacing:-.042em}
+:where(.p-hakkimizda) h1{font-size:clamp(50px,5.4vw,79px);margin:18px 0 20px}
+:where(.p-hakkimizda) h2{font-size:clamp(34px,3.45vw,53px);margin-bottom:20px}
+:where(.p-hakkimizda) h3{font-size:22px;letter-spacing:-.03em}
+:where(.p-hakkimizda) p{color:#524c46}
+:where(.p-hakkimizda) small{font-size:13px}
+:where(.p-hakkimizda) i{display:block;font-style:normal;font-weight:700;color:var(--b);font-size:14px;letter-spacing:.14em;margin-bottom:13px}
+:where(.p-hakkimizda) section{padding:64px 0}
+:where(.p-hakkimizda) .duo{display:grid;grid-template-columns:1fr 1.1fr;gap:6%;align-items:center}
+:where(.p-hakkimizda) .link{font-weight:bold;color:var(--b);font-size:16px}
+:where(.p-hakkimizda) .doc{text-align:left;padding-left:12%;border-left:1px solid var(--line)}
+:where(.p-hakkimizda) .doc:first-child{border:0;padding:0}
+:where(.p-hakkimizda) .doc span,:where(.p-hakkimizda) .doc b,:where(.p-hakkimizda) .doc small{display:block}
+:where(.p-hakkimizda) .doc b{font-size:20px;letter-spacing:-.03em}
+:where(.p-hakkimizda) .doc small{margin:3px 0 12px;font-size:15px;color:#5c554d}
+:where(.p-hakkimizda) svg{width:32px;height:32px;fill:none;stroke:var(--b);stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round}
+:where(.p-hakkimizda) footer{background:#f4efe7}
+:where(.p-hakkimizda) details{border-bottom:1px solid var(--line)}
+:where(.p-hakkimizda) summary{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:15px 0;font-size:19px;cursor:pointer;list-style:none;font-weight:700;letter-spacing:-.02em}
+:where(.p-hakkimizda) summary:after{content:'+';font-size:25px;color:var(--b);line-height:1}
+:where(.p-hakkimizda) details[open] summary{color:var(--b)}
+:where(.p-hakkimizda) details[open] summary:after{content:'−'}
+:where(.p-hakkimizda) details p{margin-right:35px}
+:where(.p-hakkimizda) .cta{background:#24211e;padding:42px 0;color:#fffaf3}
+:where(.p-hakkimizda) .cta p{color:#f2ede6;max-width:670px}
+:where(.p-hakkimizda) .cta h2{font-size:clamp(26px,2.3vw,36px);margin-bottom:12px}
+:where(.p-hakkimizda) .cta .btn{border-radius:10px}
+:where(.p-hakkimizda) .cta .btn:first-child{background:#dcb98c;color:#211f1c}
+:where(.p-hakkimizda) .cta .outline:after{display:inline}
+:where(.p-hakkimizda) footer{padding-top:40px}
+:where(.p-hakkimizda) dialog{border:0;background:#fcf9f4;border-radius:20px;padding:32px;width:min(520px,92%);color:inherit}
+:where(.p-hakkimizda) dialog::backdrop{background:#14100ccc}
+:where(.p-hakkimizda) dialog h2{font-size:31px}
+:where(.p-hakkimizda) dialog input,:where(.p-hakkimizda) dialog textarea,:where(.p-hakkimizda) dialog select{display:block;width:100%;border:1px solid #bba993;border-radius:8px;padding:9px;margin:3px 0 10px}
+:where(.p-hakkimizda) dialog label{font-size:15px}
+:where(.p-hakkimizda) dialog small{display:block;margin:14px 0}
+:where(.p-hakkimizda) #close{float:right;font-size:24px}
+:where(.p-hakkimizda) dialog .buttons{margin:18px 0}
+@media(max-width:1120px){:where(.p-hakkimizda) nav{display:none}:where(.p-hakkimizda) nav.visible{display:flex;position:absolute;top:72px;left:0;width:100%;background:#faf6ef;flex-direction:column;z-index:9;padding:22px}:where(.p-hakkimizda) header .row>div{margin-left:auto}:where(.p-hakkimizda) .cta .row{align-items:flex-start;flex-direction:column}:where(.p-hakkimizda) .doc{padding-left:8%}:where(.p-hakkimizda) .duo{gap:4%}:where(.p-hakkimizda) .doc b{font-size:17px}}
+@media(max-width:760px){:where(.p-hakkimizda) section{padding:36px 0}:where(.p-hakkimizda) .duo{display:flex;flex-direction:column;align-items:stretch;gap:22px}:where(.p-hakkimizda) .btn{font-size:14px;gap:7px;padding:12px 16px}:where(.p-hakkimizda) .buttons{gap:8px}:where(.p-hakkimizda) .doc:nth-child(odd){border:0;padding:0}:where(.p-hakkimizda) .doc:last-child{grid-column:span 2;border-top:1px solid var(--line);padding-top:14px;display:flex;gap:10px;align-items:center}:where(.p-hakkimizda) .doc:last-child small{display:none}:where(.p-hakkimizda) .doc:last-child span{margin-left:auto}:where(.p-hakkimizda) .doc small{font-size:13px}:where(.p-hakkimizda) .link{font-size:14px}:where(.p-hakkimizda) h1{font-size:clamp(36px,10.4vw,52px)}:where(.p-hakkimizda) h2{font-size:32px;margin-bottom:14px}:where(.p-hakkimizda) h3{font-size:18px}:where(.p-hakkimizda) summary{font-size:17px}:where(.p-hakkimizda) .cta{padding:32px 0}:where(.p-hakkimizda) .cta .btn{padding:12px}}
+:where(.p-hakkimizda) .intro{padding:48px 0 58px;background:linear-gradient(110deg,#f9f4ed,#eee2d2)}
+:where(.p-hakkimizda) .intro h1{font-size:clamp(48px,5.2vw,79px);line-height:1.04;letter-spacing:-.055em}
+:where(.p-hakkimizda) .intro p{font-size:clamp(18px,1.48vw,22px);max-width:530px;margin:26px 0 32px}
+:where(.p-hakkimizda) .intro figure{margin:0;position:relative}
+:where(.p-hakkimizda) .intro img{display:block;width:100%;aspect-ratio:1.15;object-fit:cover;border-radius:20px}
+:where(.p-hakkimizda) .intro figcaption{position:absolute;bottom:16px;left:16px;color:#fff;background:#1b1713b5;font-size:12px;padding:5px 12px;border-radius:6px}
+:where(.p-hakkimizda) .intro i:before,:where(.p-hakkimizda) .work i:before{display:inline-block;width:35px;height:2px;background:var(--b);content:'';vertical-align:middle;margin-right:12px}
+:where(.p-hakkimizda) .work .duo{grid-template-columns:1.03fr 1fr;gap:7%}
+:where(.p-hakkimizda) .work img{width:100%;border-radius:18px}
+:where(.p-hakkimizda) .work p{font-size:18px;margin:0 0 18px}
+:where(.p-hakkimizda) .work .link{display:inline-block;padding-bottom:3px;border-bottom:1px solid var(--b)}
+:where(.p-hakkimizda) .work aside{padding:12px 0 2px}
+:where(.p-hakkimizda) .work h2,:where(.p-hakkimizda) .goals h2{text-wrap:balance}
+:where(.p-hakkimizda) .goals{background:#efe7da;padding:50px 0}
+:where(.p-hakkimizda) .goals .duo{align-items:start;grid-template-columns:1fr 1fr;gap:0}
+:where(.p-hakkimizda) .goals article{padding-right:12%}
+:where(.p-hakkimizda) .goals article+article{padding:0 0 0 12%;border-left:1px solid #cbb699}
+:where(.p-hakkimizda) .goals h2{font-size:34px;margin:10px 0 14px}
+:where(.p-hakkimizda) .goals p{font-size:18px}
+:where(.p-hakkimizda) .doc{width:100%;padding-left:8%}
+:where(.p-hakkimizda) .work small{color:#746654}
+:where(.p-hakkimizda) .work .frame{position:relative}
+:where(.p-hakkimizda) .frame img{display:block}
+:where(.p-hakkimizda) .work .frame small{display:block;font-size:12px;margin-top:6px}
+:where(.p-hakkimizda) .intro .outline:after{display:inline;content:'↓'}
+:where(.p-hakkimizda) .intro .outline{border-color:#b5926c}
+:where(.p-hakkimizda) .brand{font-size:15px;margin-top:24px;border-top:1px solid var(--line);padding-top:19px}
+:where(.p-hakkimizda) .brand a{color:var(--b);font-weight:700}
+:where(.p-hakkimizda) .btn{letter-spacing:-.01em}
+@media(max-width:950px){:where(.p-hakkimizda) .intro .btn{font-size:14px;padding:12px 14px}:where(.p-hakkimizda) .intro h1{font-size:45px}:where(.p-hakkimizda) .intro img{aspect-ratio:.83}:where(.p-hakkimizda) .work p{font-size:16px}:where(.p-hakkimizda) .work .duo{gap:4%}}
+@media(max-width:760px){:where(.p-hakkimizda) .intro{padding:32px 0}:where(.p-hakkimizda) .intro h1{font-size:clamp(39px,10.8vw,54px);margin:10px 0}:where(.p-hakkimizda) .intro img{aspect-ratio:1.32}:where(.p-hakkimizda) .intro p{font-size:17px;margin:15px 0 20px}:where(.p-hakkimizda) .intro .buttons{gap:9px}:where(.p-hakkimizda) .intro .btn{padding:11px 12px;font-size:13px}:where(.p-hakkimizda) .work .duo{gap:20px;flex-direction:column-reverse}:where(.p-hakkimizda) .goals{padding:34px 0}:where(.p-hakkimizda) .goals article,:where(.p-hakkimizda) .goals article+article{padding:0;border:0}:where(.p-hakkimizda) .goals article+article{border-top:1px solid #cbb699;margin-top:24px;padding-top:24px}:where(.p-hakkimizda) .goals p{font-size:16px}:where(.p-hakkimizda) .goals h2{font-size:28px}:where(.p-hakkimizda) .doc:last-child b{font-size:15px}:where(.p-hakkimizda) .brand{margin-top:16px}:where(.p-hakkimizda) .work img{max-height:300px;object-fit:cover}:where(.p-hakkimizda) .work i,:where(.p-hakkimizda) .intro i,:where(.p-hakkimizda) .goals i{font-size:12px}}
+:where(.p-hakkimizda) :focus-visible{outline:3px solid #996834;outline-offset:3px}
+:where(.p-hakkimizda) [id]{scroll-margin-top:95px}
+@media(max-width:760px){:where(.p-hakkimizda) [id]{scroll-margin-top:75px}}
+:where(.p-hakkimizda) #destek{padding:52px 0}
+:where(.p-hakkimizda) #destek img{width:100%;aspect-ratio:1.62;object-fit:cover;border-radius:18px}
+:where(.p-hakkimizda) #destek small{position:absolute;bottom:14px;left:16px;color:white;background:#211e19bc;padding:5px 11px;border-radius:6px}
+:where(.p-hakkimizda) #destek h2{font-size:clamp(33px,3vw,46px)}
+:where(.p-hakkimizda) #destek p{font-size:clamp(17px,1.33vw,20px);margin-bottom:20px}
+:where(.p-hakkimizda) #rapor{padding:40px 0}
+:where(.p-hakkimizda) .rtitle{display:flex;align-items:center;gap:22px}
+:where(.p-hakkimizda) .rtitle svg{width:68px;height:68px;background:#f1e7da;border-radius:50%;color:var(--b);padding:15px;flex:none}
+:where(.p-hakkimizda) .rtitle h2{font-size:32px;margin:0 0 7px}
+:where(.p-hakkimizda) .rtitle p{font-size:17px}
+:where(.p-hakkimizda) .goals article{padding-right:7%}
+:where(.p-hakkimizda) .goals article+article{padding-left:7%;padding-right:0}
+:where(.p-hakkimizda) .goals h2{font-size:clamp(26px,2.15vw,34px)}
+@media(max-width:760px){:where(.p-hakkimizda) #destek,:where(.p-hakkimizda) #rapor{padding:30px 0}:where(.p-hakkimizda) #destek .frame{width:100%}:where(.p-hakkimizda) .goals article,:where(.p-hakkimizda) .goals article+article{padding-left:0;padding-right:0}:where(.p-hakkimizda) #rapor .row{align-items:start;flex-direction:column;gap:16px}:where(.p-hakkimizda) .rtitle svg{display:none}:where(.p-hakkimizda) .rtitle h2{font-size:27px}:where(.p-hakkimizda) .rtitle p{font-size:16px}:where(.p-hakkimizda) #destek h2{font-size:30px}:where(.p-hakkimizda) .intro h1{font-size:clamp(35px,10.4vw,54px)}}
+:where(.p-hakkimizda) .intro h1{font-size:clamp(44px,4.4vw,67px)}
+:where(.p-hakkimizda) .work h2{font-size:clamp(30px,2.9vw,44px)}
+:where(.p-hakkimizda) .intro i{letter-spacing:.1em}
+:where(.p-hakkimizda) .work p+p{margin-top:14px}
+:where(.p-hakkimizda) h1,:where(.p-hakkimizda) h2{text-wrap:balance}
+@media(max-width:760px){:where(.p-hakkimizda) .intro h1{font-size:clamp(32px,9.4vw,44px)}:where(.p-hakkimizda) .intro i{font-size:12px;letter-spacing:.07em}:where(.p-hakkimizda) .intro .btn{font-size:14px}}
+:where(.p-hakkimizda) #teknik{scroll-margin-top:18px}
+:where(.p-hakkimizda) *:focus-visible{outline:2px solid #85562b;outline-offset:4px}
+:where(.p-hakkimizda) .cta :focus-visible{outline-color:#fff}
+:where(.p-hakkimizda) .btn{min-height:44px}
+:where(.p-hakkimizda) .btn:not(.outline):hover{color:white;background:#674324}
+:where(.p-hakkimizda) .btn.outline:hover{background:#ecdfd1;color:#2b2116}
+@media(prefers-reduced-motion:reduce){:where(.p-hakkimizda) *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
